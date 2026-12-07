@@ -606,15 +606,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "convert_case"
-version = "0.11.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "affbf0190ed2caf063e3def54ff444b449371d55c58e513a95ab98eca50adb49"
-dependencies = [
- "unicode-segmentation",
-]
-
-[[package]]
 name = "cookie"
 version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3305,12 +3296,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "paste"
-version = "1.0.15"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
-
-[[package]]
 name = "percent-encoding"
 version = "2.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4233,14 +4218,13 @@ dependencies = [
 
 [[package]]
 name = "shield"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4b4b7a7d4363c7d3efaf5bd718cdcc08aa1817b7f56c1cd7d8623770310b8581"
+checksum = "627b46d51d403f36800feeea7d987f03115672ab145bdbb6a472aa903227d822"
 dependencies = [
  "async-trait",
  "bon",
  "chrono",
- "convert_case 0.11.0",
  "ordered_hash_map",
  "serde",
  "serde_json",
@@ -4250,23 +4234,22 @@ dependencies = [
 
 [[package]]
 name = "shield-axum"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a209f95c7613d80cb09ddf71fe97bd5a2b6db7aa2b4a76aebe595c2caff8d370"
+checksum = "9e5cf8e2fcc7418592fe5d78c8cd19782dd88718637333554999fe8d2b17c499"
 dependencies = [
  "axum",
  "serde",
  "serde_json",
  "shield",
  "shield-tower",
- "utoipa-axum",
 ]
 
 [[package]]
 name = "shield-bootstrap"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8e6707662121255102132f769e478942754be887b0c47127b423b54ac61d989c"
+checksum = "d09d598b82eb3c9a1c7612be2206ce803de19f35efb58d2b73daac761a6d1bab"
 dependencies = [
  "dioxus",
  "dioxus-html",
@@ -4278,9 +4261,9 @@ dependencies = [
 
 [[package]]
 name = "shield-dioxus"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ddf12ede98dd529e60b8b710168c594abecb88e9ee1c783641b80aae4234b0b0"
+checksum = "4be1f0035cda5031a1ed2430bb089cda4170d993204f1d333d30610fc06601a8"
 dependencies = [
  "anyhow",
  "dioxus",
@@ -4292,9 +4275,9 @@ dependencies = [
 
 [[package]]
 name = "shield-dioxus-axum"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "62ff8becdd9d38adf148bdc1a8b8f7ff6d3b392144986361bae8ba23c22bad70"
+checksum = "37c6ae5b1bfe3408c4504b95328739be8a0c3c331f0c5da1a5988ed868f9ae2e"
 dependencies = [
  "anyhow",
  "dioxus-server",
@@ -4305,9 +4288,9 @@ dependencies = [
 
 [[package]]
 name = "shield-memory"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2c4fefe9e15c1409efed42ced90f93cab3c8bf53086f75eb962acfa83ee1d939"
+checksum = "a6b055174ef7c307482be180725b999ca53f69f735cd6f38c7dfa6139c987c87"
 dependencies = [
  "async-trait",
  "serde",
@@ -4318,9 +4301,9 @@ dependencies = [
 
 [[package]]
 name = "shield-oauth"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ffebdb6d1e52799a37ba56191df3357f82c91078ce983a22af943651ccc925a"
+checksum = "bf09c45e66031444160a3449b2881cdf1c3b2d2f0f3c7e042352179c54ac0639"
 dependencies = [
  "async-trait",
  "bon",
@@ -4337,9 +4320,9 @@ dependencies = [
 
 [[package]]
 name = "shield-tower"
-version = "0.4.0"
+version = "0.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e98491a47154335be41d697a03cf9aff6fa9dffbfbc1f4cf30e9830b3463df3b"
+checksum = "0402d6bcd659ff2e7c95f80c483342890b7eab9f6aeadb2499829a16028e52a9"
 dependencies = [
  "async-trait",
  "http",
@@ -5095,42 +5078,6 @@ name = "utf_types"
 version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6"
-
-[[package]]
-name = "utoipa"
-version = "5.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8bde15df68e80b16c7d16b9616e80770ad158988daa56a27dccd1e55558b0160"
-dependencies = [
- "indexmap 2.14.2",
- "serde",
- "serde_json",
- "utoipa-gen",
-]
-
-[[package]]
-name = "utoipa-axum"
-version = "0.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7c25bae5bccc842449ec0c5ddc5cbb6a3a1eaeac4503895dc105a1138f8234a0"
-dependencies = [
- "axum",
- "paste",
- "tower-layer",
- "tower-service",
- "utoipa",
-]
-
-[[package]]
-name = "utoipa-gen"
-version = "5.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6ba0b99ee52df3028635d93840c797102da61f8a7bb3cf751032455895b52ef8"
-dependencies = [
- "proc-macro2",
- "quote",
- "syn 2.0.119",
-]
 
 [[package]]
 name = "uuid"
