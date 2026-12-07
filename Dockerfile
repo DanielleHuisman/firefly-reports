@@ -3,7 +3,7 @@
 FROM rust:latest@sha256:223cc32ddca8f3ee90c436dbc94b6b5f052ea7f9653c5201e9612f08ad7d21b8 AS base
 
 RUN BINSTALL_VERSION=v1.27.0 curl -L --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-binstall-release.sh | bash
-RUN cargo binstall -y cargo-chef@0.1.78 sccache@0.19.0
+RUN cargo binstall -y cargo-chef@0.1.78 sccache@0.20.1
 ENV RUSTC_WRAPPER=sccache SCCACHE_DIR=/sccache
 
 ARG RELEASE
