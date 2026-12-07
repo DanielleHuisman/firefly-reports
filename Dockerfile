@@ -25,7 +25,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry \
 
 FROM base AS builder
 
-RUN cargo binstall -y dioxus-cli@0.7.10
+RUN cargo binstall -y dioxus-cli@0.7.11
 
 WORKDIR /usr/src/firefly-reports
 
