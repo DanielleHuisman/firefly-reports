@@ -79,7 +79,7 @@ pub async fn server(app: fn() -> Element) -> Result<Router> {
                 .build()]),
         )],
         ShieldOptions::default(),
-    );
+    )?;
     let shield_layer = ShieldLayer::new(shield.clone());
 
     // Initialize router
